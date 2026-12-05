@@ -35,13 +35,14 @@
     navBtn.addEventListener('click', function () {
       var open = nav.classList.toggle('is-open');
       navBtn.setAttribute('aria-expanded', String(open));
+      navBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     });
     nav.addEventListener('click', function (e) {
-      if (e.target.closest('a')) { nav.classList.remove('is-open'); navBtn.setAttribute('aria-expanded', 'false'); }
+      if (e.target.closest('a')) { nav.classList.remove('is-open'); navBtn.setAttribute('aria-expanded', 'false'); navBtn.setAttribute('aria-label', 'Open menu'); }
     });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && nav.classList.contains('is-open')) {
-        nav.classList.remove('is-open'); navBtn.setAttribute('aria-expanded', 'false'); navBtn.focus();
+        nav.classList.remove('is-open'); navBtn.setAttribute('aria-expanded', 'false'); navBtn.setAttribute('aria-label', 'Open menu'); navBtn.focus();
       }
     });
   }

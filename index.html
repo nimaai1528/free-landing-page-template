@@ -64,7 +64,8 @@
 
     <!-- ================= LOGOS ================= -->
     <section aria-label="Customers" class="container" style="padding-bottom:3rem">
-      <!-- EDIT: replace logo-1..5.svg with your customers' or partners' logos (only with permission) -->
+      <!-- EDIT: replace logo-1..5.svg with your customers' or partners' logos (only with permission),
+           and set each alt to the company name, e.g. alt="Acme" -->
       <p class="logo-caption">Used by teams at</p>
       <div class="logo-strip">
         <img src="images/logo-1.svg" width="140" height="48" alt="Customer logo 1">
@@ -76,12 +77,12 @@
     </section>
 
     <!-- ================= FEATURES ================= -->
-    <section class="section section-alt" id="features">
+    <section class="section section-alt" id="features" aria-labelledby="features-title">
       <div class="container">
         <div class="section-head">
           <!-- EDIT: section title and intro -->
           <span class="eyebrow">Features</span>
-          <h2>Everything your team needs, nothing it doesn't</h2>
+          <h2 id="features-title">Everything your team needs, nothing it doesn't</h2>
           <p>Six focused tools that work together out of the box.</p>
         </div>
         <div class="grid grid-3">
@@ -121,13 +122,14 @@
     </section>
 
     <!-- ================= HOW IT WORKS ================= -->
-    <section class="section" id="how">
+    <section class="section" id="how" aria-labelledby="how-title">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">How it works</span>
-          <h2>Up and running in three steps</h2>
+          <h2 id="how-title">Up and running in three steps</h2>
         </div>
-        <ol class="grid grid-3 steps" style="list-style:none;padding:0;margin:0">
+        <!-- role="list" keeps list semantics in Safari/VoiceOver when list-style is none -->
+        <ol class="grid grid-3 steps" role="list" style="list-style:none;padding:0;margin:0">
           <!-- EDIT: the three onboarding steps -->
           <li class="card step"><h3>Create a workspace</h3><p>Sign up with your email and name your first project.</p></li>
           <li class="card step"><h3>Invite your team</h3><p>Send a link. Teammates join in one click, no setup required.</p></li>
@@ -169,11 +171,11 @@
     </section>
 
     <!-- ================= PRICING ================= -->
-    <section class="section" id="pricing">
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">Pricing</span>
-          <h2>Simple pricing that grows with you</h2>
+          <h2 id="pricing-title">Simple pricing that grows with you</h2>
           <p>Start free. Upgrade when your team does.</p>
         </div>
         <div class="grid grid-3">
@@ -182,7 +184,7 @@
             <h3>Starter</h3>
             <p class="muted">For individuals and tiny teams.</p>
             <p class="price">$0 <small>/ month</small></p>
-            <ul class="check-list"><li>Up to 3 members</li><li>Unlimited tasks</li><li>Basic charts</li></ul>
+            <ul class="check-list" role="list"><li>Up to 3 members</li><li>Unlimited tasks</li><li>Basic charts</li></ul>
             <a class="btn btn-ghost btn-block" href="#signup">Start free</a>
           </article>
           <article class="card price-card is-featured">
@@ -190,14 +192,14 @@
             <h3>Team</h3>
             <p class="muted">For growing teams that ship weekly.</p>
             <p class="price">$8 <small>/ user / month</small></p>
-            <ul class="check-list"><li>Unlimited members</li><li>Docs and integrations</li><li>Daily digest</li><li>Priority email support</li></ul>
+            <ul class="check-list" role="list"><li>Unlimited members</li><li>Docs and integrations</li><li>Daily digest</li><li>Priority email support</li></ul>
             <a class="btn btn-primary btn-block" href="#signup">Start 14-day trial</a>
           </article>
           <article class="card price-card">
             <h3>Business</h3>
             <p class="muted">For organisations with extra needs.</p>
             <p class="price">Custom</p>
-            <ul class="check-list"><li>Everything in Team</li><li>Single sign-on</li><li>Custom contract</li></ul>
+            <ul class="check-list" role="list"><li>Everything in Team</li><li>Single sign-on</li><li>Custom contract</li></ul>
             <a class="btn btn-ghost btn-block" href="#signup">Contact sales</a>
           </article>
         </div>
@@ -205,9 +207,9 @@
     </section>
 
     <!-- ================= FAQ ================= -->
-    <section class="section section-alt" id="faq">
+    <section class="section section-alt" id="faq" aria-labelledby="faq-title">
       <div class="container">
-        <div class="section-head"><span class="eyebrow">FAQ</span><h2>Questions, answered</h2></div>
+        <div class="section-head"><span class="eyebrow">FAQ</span><h2 id="faq-title">Questions, answered</h2></div>
         <div class="faq">
           <!-- EDIT: each <details> is one question. Copy to add more. -->
           <details><summary>Is there a free plan?</summary><p>Yes. The Starter plan is free forever for up to three people.</p></details>
@@ -219,11 +221,11 @@
     </section>
 
     <!-- ================= SIGN-UP CTA ================= -->
-    <section class="section" id="signup">
+    <section class="section" id="signup" aria-labelledby="signup-title">
       <div class="container">
         <div class="cta-band">
           <!-- EDIT: final call to action -->
-          <h2>Ready for calmer projects?</h2>
+          <h2 id="signup-title">Ready for calmer projects?</h2>
           <p>Join the early access list and we'll send your invite as soon as a spot opens.</p>
           <!-- Demo form: see README "Forms" to connect it (e.g. Netlify Forms). -->
           <form class="inline-form" name="early-access" method="post" data-netlify="true" data-demo-form>
@@ -240,7 +242,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <!-- EDIT: company name and footer links -->
+      <!-- EDIT: company name and footer links (replace the "#" placeholders with real Privacy and Terms pages) -->
       <p style="margin:0">&copy; <span data-year>2026</span> Lumen. All rights reserved.</p>
       <ul class="footer-links">
         <li><a href="#features">Features</a></li>
